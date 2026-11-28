@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RH Capital | IT Operations, Quantitative Research & Advisory</title>
+  <meta name="description" content="RH Capital — Independent advisory, enterprise IT operations consulting, and quantitative market research." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 22px 0;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+    .brand span { color: var(--accent); }
+    .nav-cta {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 8px 16px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      transition: border-color 0.2s;
+    }
+    .nav-cta:hover { border-color: var(--accent); }
+    .hero {
+      padding: 84px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.18;
+      font-weight: 700;
+      margin-bottom: 20px;
+      max-width: 740px;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 640px;
+      margin-bottom: 32px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #0b1120;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 26px;
+    }
+    .card h2 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+    .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .contact {
+      padding: 64px 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+    }
+    .contact h2 {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+    .contact p { color: var(--muted); }
+    .email-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 14px 22px;
+      border-radius: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1rem;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .email-box:hover { border-color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">RH <span>Capital</span></div>
+      <a class="nav-cta" href="mailto:robert@rhcapital.org">Contact</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Independent Advisory &amp; Technology Operations</div>
+      <h1>Infrastructure resilience, market analytics, and disciplined capital strategy.</h1>
+      <p>
+        RH Capital is an independent firm focused on enterprise IT operations consulting,
+        systems architecture evaluation, and quantitative market research.
+      </p>
+      <a class="btn" href="mailto:robert@rhcapital.org?subject=Inquiry%20-%20RH%20Capital">Get in Touch</a>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>IT Operations &amp; Systems</h2>
+        <p>
+          Cloud infrastructure reliability, enterprise workflow automation, and technical
+          vendor evaluation for modern operational environments.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Market &amp; Quantitative Research</h2>
+        <p>
+          Data-driven analysis across electronic futures markets, execution infrastructure,
+          and risk management frameworks.
+        </p>
+      </div>
+      <div class="card">
+        <h2>Technology Advisory</h2>
+        <p>
+          Independent B2B software assessments, product usability feedback, and enterprise
+          architecture benchmarking.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div>
+        <h2>Direct Inquiries</h2>
+        <p>For advisory, research, or operational consultations, reach out directly by email.</p>
+      </div>
+      <a class="email-box" href="mailto:robert@rhcapital.org">robert@rhcapital.org</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; width:100%; flex-wrap:wrap; gap:12px;">
+      <span>&copy; 2026 RH Capital. All rights reserved.</span>
+      <span>robert@rhcapital.org</span>
+    </div>
+  </footer>
+</body>
+</html>
